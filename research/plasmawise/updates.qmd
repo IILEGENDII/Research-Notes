@@ -51,4 +51,4 @@ Next steps for Helion
 
 | Parameter | Range | Sources |
 |---|---|---|
-| Band Gap | 3.03 ± 0.02 eV | [de Oliveira et al.](https://www.scielo.br/j/mr/a/P9BNCrSZV3h53qv6NzYtFZy/?format=pdf&lang=en#page=3)<br> |
+| Band Gap | 3.03 ± 0.02 eV <br> 3.03 ± 0.03 eV <br> 3.03 eV <br> | [de Oliveira et al.](https://www.scielo.br/j/mr/a/P9BNCrSZV3h53qv6NzYtFZy/?format=pdf&lang=en#page=3)<br> [Mainali et al.](https://pubs.aip.org/avs/sss/article-abstract/31/2/026003/3313337/Optical-properties-of-4H-SiC-and-6H-SiC-from?redirectedFrom=fulltext)<br> [Ha et al.](https://www-sciencedirect-com.offcampus.lib.washington.edu/science/article/pii/S0168900207005955)<br> |
