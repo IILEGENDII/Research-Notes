@@ -50,7 +50,7 @@ Next steps for Helion
 **6H SiC Parameter Range**
 
 ```{=html}
-<table class="table" style="width: 100%;">
+<table class="table" style="width: 100%; border-top: 2px solid var(--bs-table-group-separator-color, #91989e); border-bottom: 2px solid var(--bs-table-group-separator-color, #91989e);">
   <colgroup>
     <col style="width: 17%;">
     <col style="width: 60%;">
