@@ -82,7 +82,7 @@ Next steps for Helion
     <tr>
       <th scope="rowgroup" rowspan="15" style="vertical-align: top; font-weight: normal;">Electron Affinity</th>
       <td>2.2 eV (Si-face (0001), 1×1 and √3×√3 R30°; cited)</td>
-      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2" target="_blank" rel="noopener">Benjamin (cited in Hartman et al.)</a></td>
+      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2" target="_blank" rel="noopener">Hartman et al.</a></td>
     </tr>
     <tr>
       <td>~2.6 eV (freshly cleaved nonpolar (11̅20); calculated)</td>
@@ -98,7 +98,7 @@ Next steps for Helion
     </tr>
     <tr>
       <td>3.2 eV (Si-face (0001), 3×3; cited)</td>
-      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2" target="_blank" rel="noopener">Benjamin (cited in Hartman et al.)</a></td>
+      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2" target="_blank" rel="noopener">Hartman et al.</a></td>
     </tr>
     <tr>
       <td>3.3 eV (Si-face; inferred assuming midgap surface Fermi level)</td>
@@ -118,11 +118,11 @@ Next steps for Helion
     </tr>
     <tr>
       <td>3.7 eV (n- and p-type Si-face; inferred from retarding-field data)</td>
-      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Wiets et al. (cited value)</a></td>
+      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Wiets et al.</a></td>
     </tr>
     <tr>
       <td>3.7–3.8 eV (n-type Si-face; dry oxidation at 1275°C; SiC/SiO₂ barrier)</td>
-      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Alok et al. (cited in Wiets et al.)</a></td>
+      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Wiets et al.</a></td>
     </tr>
     <tr>
       <td>~4.0 eV (n-type, O₂ exposure 30 s; inferred from UPS)</td>
