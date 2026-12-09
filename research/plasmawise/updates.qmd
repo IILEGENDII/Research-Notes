@@ -40,3 +40,15 @@ Next steps for Helion
 - Start with 3C SiC
 
 
+## December 2026
+
+### December 9, 2026
+
+3C SiC yields very few results, and the provided ELF file is likely for 6H SiC; will begin finding parameter range with 6H SiC first
+
+
+**6H SiC Parameter Range**
+
+| Parameter | Range | Sources |
+|---|---|---|
+| Band Gap | 3.03 ± 0.02 eV | [de Oliveira et al.](https://www.scielo.br/j/mr/a/P9BNCrSZV3h53qv6NzYtFZy/?format=pdf&lang=en#page=3)<br> |
