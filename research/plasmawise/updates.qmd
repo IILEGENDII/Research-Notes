@@ -56,14 +56,14 @@ Next steps for Helion
     <col style="width: 60%;">
     <col style="width: 23%;">
   </colgroup>
-  <thead>
+  <thead class="table-group-divider">
     <tr>
       <th scope="col">Parameter</th>
       <th scope="col">Range</th>
       <th scope="col">Sources</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody class="table-group-divider">
     <tr>
       <th scope="rowgroup" rowspan="3" style="vertical-align: top; font-weight: normal;">Band Gap</th>
       <td>3.03 ± 0.02 eV</td>
