@@ -141,5 +141,84 @@ Next steps for Helion
       <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2022-01/1.591471%20%281%29.pdf#page=9" target="_blank" rel="noopener">O’Brien et al.</a></td>
     </tr>
   </tbody>
+  <tbody class="table-group-divider">
+    <tr>
+      <th scope="rowgroup" rowspan="19" style="vertical-align: top; font-weight: normal;">Lattice Constant</th>
+      <td>a = 3.071 Å, c = 15.069 Å (HSE06 calculation)</td>
+      <td><a href="https://www.mdpi.com/2073-4352/16/8/527" target="_blank" rel="noopener">Iqbal et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.080 Å, c = 15.1142 Å (PBEsol calculation)</td>
+      <td><a href="https://www.mdpi.com/2073-4352/16/8/527" target="_blank" rel="noopener">Iqbal et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0805 Å, c = 15.1151 Å (room temperature; reference values)</td>
+      <td><a href="https://fisicaechimica.unipa.it/agnello/prin2017/fundamentals%20of%20silicon%20carbide%20technology.pdf#page=25" target="_blank" rel="noopener">Kimoto and Cooper</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.08060 ± 0.00010 Å, c = 15.1151 ± 0.0009 Å (ambient; single-crystal XRD)</td>
+      <td><a href="https://ousar.lib.okayama-u.ac.jp/files/public/6/69357/2025092613085021922/fulltext.pdf#page=8" target="_blank" rel="noopener">Maitani et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.08086 Å, c = 15.1174 Å (300 K; reference values)</td>
+      <td><a href="https://www.sciencedirect.com/science/article/abs/pii/0921510795012761" target="_blank" rel="noopener">Porter and Davis</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0810 ± 0.0002 Å, c = 15.1248 ± 0.0010 Å (natural moissanite; single-crystal XRD)</td>
+      <td><a href="https://doi.org/10.2138/am.2007.2346" target="_blank" rel="noopener">Capitani et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.08129 ± 0.00004 Å, c = 15.11976 ± 0.00006 Å (single-crystal XRD; reported prior data)</td>
+      <td><a href="https://doi.org/10.1107/S0108767300012915" target="_blank" rel="noopener">Bauer et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0814 ± 0.0008 Å, c = 15.121 ± 0.002 Å (ambient; high-pressure-synthesized crystal)</td>
+      <td><a href="https://epub.uni-bayreuth.de/id/eprint/6657/1/s00269-022-01189-3.pdf#page=3" target="_blank" rel="noopener">Koemets et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0815 Å, c = 15.117 Å (20°C; literature fit)</td>
+      <td><a href="https://www.nist.gov/system/files/documents/srd/jpcrd529.pdf#page=8" target="_blank" rel="noopener">Munro</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0817 Å, c = 15.1183 Å (reference values)</td>
+      <td><a href="https://strathprints.strath.ac.uk/44793/1/SiC_paper.pdf#page=2" target="_blank" rel="noopener">Luo et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.085 Å, c = 15.123 Å (GGA calculation)</td>
+      <td><a href="https://www.mdpi.com/2073-4352/12/1/51" target="_blank" rel="noopener">Shu et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.08583 ± 0.00027 Å, c = 15.1422 ± 0.0017 Å (300 K; Al ~10¹⁸ cm⁻³; XRD)</td>
+      <td><a href="https://www.scientific.net/MSF.600-603.517" target="_blank" rel="noopener">Stockmeier et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.08590 ± 0.00011 Å, c = 15.1436 ± 0.0014 Å (300 K; Al ~10¹⁹ cm⁻³; XRD)</td>
+      <td><a href="https://www.scientific.net/MSF.600-603.517" target="_blank" rel="noopener">Stockmeier et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.08594 ± 0.00006 Å, c = 15.1479 ± 0.0004 Å (300 K; N &lt;5×10¹⁷ cm⁻³; XRD)</td>
+      <td><a href="https://www.scientific.net/MSF.600-603.517" target="_blank" rel="noopener">Stockmeier et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0874 Å, c = 15.144 Å (500°C; literature fit)</td>
+      <td><a href="https://www.nist.gov/system/files/documents/srd/jpcrd529.pdf#page=8" target="_blank" rel="noopener">Munro</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.095 Å, c = 15.184 Å (PBE calculation)</td>
+      <td><a href="https://www.mdpi.com/2073-4352/16/8/527" target="_blank" rel="noopener">Iqbal et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.095 Å, c = 15.187 Å (DFT calculation)</td>
+      <td><a href="https://doi.org/10.1088/1367-2630/12/4/043024" target="_blank" rel="noopener">Sołtys et al.</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.0950 Å, c = 15.179 Å (1000°C; literature fit)</td>
+      <td><a href="https://www.nist.gov/system/files/documents/srd/jpcrd529.pdf#page=8" target="_blank" rel="noopener">Munro</a></td>
+    </tr>
+    <tr>
+      <td>a = 3.097 Å, c = 15.194 Å (PBE calculation)</td>
+      <td><a href="https://link.aps.org/accepted/10.1103/PhysRevB.107.115207#page=5" target="_blank" rel="noopener">Zhang and Kioupakis</a></td>
+    </tr>
+  </tbody>
 </table>
 ```
