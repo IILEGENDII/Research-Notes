@@ -49,7 +49,97 @@ Next steps for Helion
 
 **6H SiC Parameter Range**
 
-| Parameter | Range | Sources |
-|---|---|---|
-| Band Gap | 3.03 ± 0.02 eV <br> 3.03 ± 0.03 eV <br> 3.03 eV <br> | [de Oliveira et al.](https://www.scielo.br/j/mr/a/P9BNCrSZV3h53qv6NzYtFZy/?format=pdf&lang=en#page=3)<br> [Mainali et al.](https://pubs.aip.org/avs/sss/article-abstract/31/2/026003/3313337/Optical-properties-of-4H-SiC-and-6H-SiC-from?redirectedFrom=fulltext)<br> [Ha et al.](https://www-sciencedirect-com.offcampus.lib.washington.edu/science/article/pii/S0168900207005955)<br> |
-| Electron Affinity | 2.2 eV (Si-face (0001), 1×1 and √3×√3 R30° surfaces; cited values) <br> ~2.6 eV (freshly cleaved nonpolar (11̅20) surface; calculated) <br> 2.8 eV (clean p-type Si-face (0001), 1×1, UHV; UPS) <br> 3.1 eV (same surface after Sb desorption above 300°C, residual Sb oxide; UPS) <br> 3.2 eV (Si-face (0001), 3×3 reconstruction; cited value) <br> 3.3 eV (Si-face; inferred from work function assuming midgap surface Fermi level) <br> 3.34 ± 0.05 eV (contact potential measurement; possible minor 4H admixture, surface preparation not specified) <br> 3.5 eV (device simulation input; surface condition not specified) <br> 3.6 eV (solar cell simulation input at 300 K; surface condition not specified) <br> 3.7 eV (n- and p-type Si-face; inferred from retarding-field data) <br> 3.7–3.8 eV (n-type Si-face, dry thermal oxidation at 1275°C; inferred from SiC/SiO₂ barrier) <br> ~4.0 eV (n-type SiC, 30 s oxygen exposure; inferred from UPS ionization energy minus 3.02 eV band gap) <br> 4.0 ± 0.2 eV (n-type Si-face, √3×√3 R30° reconstruction; UPS) <br> 4.1 eV (p-type carbon-enriched Si-face, 1×1, UHV anneal up to 800°C, before Al₂O₃ deposition; UPS) <br> ~4.7 eV (n-type SiC, oxygen plasma for 30 or 60 s; oxide present, inferred from UPS ionization energy minus 3.02 eV band gap; not bare SiC) <br> | [Benjamin (cited in Hartman et al.)](https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2)<br> [Bertelli](https://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-0006-B495-7/bertelli.pdf?sequence=1#page=93)<br> [Grodzicki et al.](https://www.sciencedirect.com/science/article/pii/S0042207X17308564)<br> [Grodzicki et al.](https://www.sciencedirect.com/science/article/pii/S0042207X17308564)<br> [Benjamin (cited in Hartman et al.)](https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2)<br> [Porter and Davis](https://www.sciencedirect.com/science/article/abs/pii/0921510795012761)<br> [Brauer et al.](https://link.aps.org/pdf/10.1103/PhysRevB.54.2512#page=5)<br> [Yazaki et al.](https://www.tandfonline.com/doi/pdf/10.1080/27660400.2026.2617671#page=4)<br> [Taibi and Abid](https://www.scientific.net/MSF.1062.427.pdf#page=5)<br> [Wiets et al. (cited value)](https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission)<br> [Alok et al. (cited in Wiets et al.)](https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission)<br> [O’Brien et al.](https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2022-01/1.591471%20%281%29.pdf#page=9)<br> [Wiets et al.](https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission)<br> [Lewandków et al.](https://doi.org/10.1016/j.vacuum.2020.109345)<br> [O’Brien et al.](https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2022-01/1.591471%20%281%29.pdf#page=9)<br> |
+```{=html}
+<table class="table" style="width: 100%;">
+  <colgroup>
+    <col style="width: 17%;">
+    <col style="width: 60%;">
+    <col style="width: 23%;">
+  </colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Parameter</th>
+      <th scope="col">Range</th>
+      <th scope="col">Sources</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="rowgroup" rowspan="3" style="vertical-align: top; font-weight: normal;">Band Gap</th>
+      <td>3.03 ± 0.02 eV</td>
+      <td><a href="https://www.scielo.br/j/mr/a/P9BNCrSZV3h53qv6NzYtFZy/?format=pdf&amp;lang=en#page=3" target="_blank" rel="noopener">de Oliveira et al.</a></td>
+    </tr>
+    <tr>
+      <td>3.03 ± 0.03 eV</td>
+      <td><a href="https://pubs.aip.org/avs/sss/article-abstract/31/2/026003/3313337/Optical-properties-of-4H-SiC-and-6H-SiC-from?redirectedFrom=fulltext" target="_blank" rel="noopener">Mainali et al.</a></td>
+    </tr>
+    <tr>
+      <td>3.03 eV</td>
+      <td><a href="https://www-sciencedirect-com.offcampus.lib.washington.edu/science/article/pii/S0168900207005955" target="_blank" rel="noopener">Ha et al.</a></td>
+    </tr>
+  </tbody>
+  <tbody class="table-group-divider">
+    <tr>
+      <th scope="rowgroup" rowspan="15" style="vertical-align: top; font-weight: normal;">Electron Affinity</th>
+      <td>2.2 eV (Si-face (0001), 1×1 and √3×√3 R30°; cited)</td>
+      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2" target="_blank" rel="noopener">Benjamin (cited in Hartman et al.)</a></td>
+    </tr>
+    <tr>
+      <td>~2.6 eV (freshly cleaved nonpolar (11̅20); calculated)</td>
+      <td><a href="https://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-0006-B495-7/bertelli.pdf?sequence=1#page=93" target="_blank" rel="noopener">Bertelli</a></td>
+    </tr>
+    <tr>
+      <td>2.8 eV (clean p-type Si-face, 1×1; UHV, UPS)</td>
+      <td><a href="https://www.sciencedirect.com/science/article/pii/S0042207X17308564" target="_blank" rel="noopener">Grodzicki et al.</a></td>
+    </tr>
+    <tr>
+      <td>3.1 eV (Sb desorption above 300°C; residual Sb oxide; UPS)</td>
+      <td><a href="https://www.sciencedirect.com/science/article/pii/S0042207X17308564" target="_blank" rel="noopener">Grodzicki et al.</a></td>
+    </tr>
+    <tr>
+      <td>3.2 eV (Si-face (0001), 3×3; cited)</td>
+      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2021-12/1-s2.0-S0169433204013674-main.pdf#page=2" target="_blank" rel="noopener">Benjamin (cited in Hartman et al.)</a></td>
+    </tr>
+    <tr>
+      <td>3.3 eV (Si-face; inferred assuming midgap surface Fermi level)</td>
+      <td><a href="https://www.sciencedirect.com/science/article/abs/pii/0921510795012761" target="_blank" rel="noopener">Porter and Davis</a></td>
+    </tr>
+    <tr>
+      <td>3.34 ± 0.05 eV (contact potential; possible 4H admixture; surface unspecified)</td>
+      <td><a href="https://link.aps.org/pdf/10.1103/PhysRevB.54.2512#page=5" target="_blank" rel="noopener">Brauer et al.</a></td>
+    </tr>
+    <tr>
+      <td>3.5 eV (device simulation input; surface unspecified)</td>
+      <td><a href="https://www.tandfonline.com/doi/pdf/10.1080/27660400.2026.2617671#page=4" target="_blank" rel="noopener">Yazaki et al.</a></td>
+    </tr>
+    <tr>
+      <td>3.6 eV (solar cell simulation input, 300 K; surface unspecified)</td>
+      <td><a href="https://www.scientific.net/MSF.1062.427.pdf#page=5" target="_blank" rel="noopener">Taibi and Abid</a></td>
+    </tr>
+    <tr>
+      <td>3.7 eV (n- and p-type Si-face; inferred from retarding-field data)</td>
+      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Wiets et al. (cited value)</a></td>
+    </tr>
+    <tr>
+      <td>3.7–3.8 eV (n-type Si-face; dry oxidation at 1275°C; SiC/SiO₂ barrier)</td>
+      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Alok et al. (cited in Wiets et al.)</a></td>
+    </tr>
+    <tr>
+      <td>~4.0 eV (n-type, O₂ exposure 30 s; inferred from UPS)</td>
+      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2022-01/1.591471%20%281%29.pdf#page=9" target="_blank" rel="noopener">O’Brien et al.</a></td>
+    </tr>
+    <tr>
+      <td>4.0 ± 0.2 eV (n-type Si-face, √3×√3 R30°; UPS)</td>
+      <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Wiets et al.</a></td>
+    </tr>
+    <tr>
+      <td>4.1 eV (p-type, C-enriched Si-face, 1×1; UHV anneal up to 800°C; pre-Al₂O₃; UPS)</td>
+      <td><a href="https://doi.org/10.1016/j.vacuum.2020.109345" target="_blank" rel="noopener">Lewandków et al.</a></td>
+    </tr>
+    <tr>
+      <td>~4.7 eV (n-type, O₂ plasma 30 or 60 s; inferred from UPS; oxidized)</td>
+      <td><a href="https://nemanich.physics.asu.edu/sites/g/files/litvpz5121/files/2022-01/1.591471%20%281%29.pdf#page=9" target="_blank" rel="noopener">O’Brien et al.</a></td>
+    </tr>
+  </tbody>
+</table>
+```
