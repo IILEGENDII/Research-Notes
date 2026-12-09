@@ -113,10 +113,6 @@ Next steps for Helion
       <td><a href="https://www.tandfonline.com/doi/pdf/10.1080/27660400.2026.2617671#page=4" target="_blank" rel="noopener">Yazaki et al.</a></td>
     </tr>
     <tr>
-      <td>3.6 eV (solar cell simulation input, 300 K; surface unspecified)</td>
-      <td><a href="https://www.scientific.net/MSF.1062.427.pdf#page=5" target="_blank" rel="noopener">Taibi and Abid</a></td>
-    </tr>
-    <tr>
       <td>3.7 eV (n- and p-type Si-face; inferred from retarding-field data)</td>
       <td><a href="https://www.researchgate.net/publication/228884170_Electronic_structure_of_SiC0001_surfaces_studied_by_two-photon_photoemission" target="_blank" rel="noopener">Wiets et al.</a></td>
     </tr>
